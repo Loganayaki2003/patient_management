@@ -1,0 +1,2 @@
+billing-service/src/main/resources/application.properties
+patient-service/src/main/resources/application.properties
